@@ -46,12 +46,12 @@ Total: **6,050** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-20 | 3 | 1 | 0 | 3 | 0 | 24 |
-| 90d | 2026-09-20 | 3 | 1 | 0 | 3 | 0 | 30 |
-| last180d | 2026-06-22 | 18 | 4 | 0 | 21 | 0 | 113 |
-| 360d | 2025-12-24 | 18 | 4 | 0 | 21 | 0 | 118 |
-| last720d | 2024-12-29 | 18 | 4 | 0 | 21 | 0 | 119 |
+| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-21 | 3 | 1 | 0 | 3 | 0 | 11 |
+| 90d | 2026-09-21 | 3 | 1 | 0 | 3 | 0 | 28 |
+| last180d | 2026-06-23 | 17 | 4 | 0 | 21 | 0 | 106 |
+| 360d | 2025-12-25 | 18 | 4 | 0 | 21 | 0 | 118 |
+| last720d | 2024-12-30 | 18 | 4 | 0 | 21 | 0 | 119 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for xled lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:10Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:54:11Z._
