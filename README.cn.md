@@ -14,13 +14,13 @@ x install xled
 
 ## 代码洞察
 
-合计: **6,050** 行代码（覆盖前 5 种语言、共 **44** 个文件）。
+合计: **6,498** 行代码（覆盖前 5 种语言、共 **47** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 6,011 | 463 | 685 | 33 |
+| Rust | 6,459 | 472 | 750 | 36 |
 | Toml | 39 | 3 | 2 | 1 |
-| Markdown | 0 | 903 | 353 | 10 |
+| Markdown | 0 | 906 | 353 | 10 |
 
 ## 源代码
 
@@ -30,8 +30,8 @@ x install xled
 
 ## 发布
 
-- **最新版本**: `v0.13.2` (2026-11-20)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v0.13.3` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 3 个
 
 ## 流行度
@@ -40,26 +40,26 @@ x install xled
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 4 · **开放 PR**: 0 · **已关闭 issue**: 21 · **开放 issue**: 0 · **提交数**: 119
+- **发布数**: 19 · **已合并 PR**: 4 · **开放 PR**: 0 · **已关闭 issue**: 21 · **开放 issue**: 0 · **提交数**: 129
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-31 | 1 | 1 | 0 | 1 | 0 | 11 |
-| 90d | 2026-10-01 | 3 | 1 | 0 | 3 | 0 | 24 |
-| last180d | 2026-07-03 | 16 | 4 | 0 | 21 | 0 | 99 |
-| 360d | 2026-01-04 | 18 | 4 | 0 | 21 | 0 | 118 |
-| last720d | 2025-01-09 | 18 | 4 | 0 | 21 | 0 | 119 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 11 |
+| last60d | 2026-11-01 | 2 | 1 | 0 | 1 | 0 | 21 |
+| 90d | 2026-10-02 | 4 | 1 | 0 | 3 | 0 | 34 |
+| last180d | 2026-07-04 | 17 | 4 | 0 | 21 | 0 | 109 |
+| 360d | 2026-01-05 | 19 | 4 | 0 | 21 | 0 | 128 |
+| last720d | 2025-01-10 | 19 | 4 | 0 | 21 | 0 | 129 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [xled-x86_64-pc-windows-msvc.zip](https://github.com/excelano/xled/releases/download/v0.13.2/xled-x86_64-pc-windows-msvc.zip) | 1.2 MiB | `native/win/x64` |
-| [xled_0.13.2-1_amd64.deb](https://github.com/excelano/xled/releases/download/v0.13.2/xled_0.13.2-1_amd64.deb) | 1004.2 KiB | `runtime/deb/amd64` |
-| [xled_0.13.2-1_arm64.deb](https://github.com/excelano/xled/releases/download/v0.13.2/xled_0.13.2-1_arm64.deb) | 875.2 KiB | `runtime/deb/arm64` |
+| [xled-x86_64-pc-windows-msvc.zip](https://github.com/excelano/xled/releases/download/v0.13.3/xled-x86_64-pc-windows-msvc.zip) | 1.2 MiB | `native/win/x64` |
+| [xled_0.13.3-1_amd64.deb](https://github.com/excelano/xled/releases/download/v0.13.3/xled_0.13.3-1_amd64.deb) | 998.3 KiB | `runtime/deb/amd64` |
+| [xled_0.13.3-1_arm64.deb](https://github.com/excelano/xled/releases/download/v0.13.3/xled_0.13.3-1_arm64.deb) | 869.8 KiB | `runtime/deb/arm64` |
 
 ## 改进这些数据
 
@@ -70,4 +70,4 @@ xled 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:23:47Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:26:16Z._
