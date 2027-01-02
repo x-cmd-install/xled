@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1248085,
       "digest": "sha256:9928d8207bd371856097583a6971ae6bae3b13479ba9f4a37ffcc665197cabc8",
-      "download_count": 57,
+      "download_count": 77,
       "created_at": "2026-12-31T02:41:48Z",
       "updated_at": "2026-12-31T02:41:50Z",
       "browser_download_url": "https://github.com/excelano/xled/releases/download/v0.13.3/xled-x86_64-pc-windows-msvc.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1022280,
       "digest": "sha256:9aca0599a4c6d283c9555ecdb1da253ddc100232cbc24db2bf98c97086d6d416",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-31T02:41:48Z",
       "updated_at": "2026-12-31T02:41:51Z",
       "browser_download_url": "https://github.com/excelano/xled/releases/download/v0.13.3/xled_0.13.3-1_amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 890712,
       "digest": "sha256:6705c87b74214a308e2b682f1567e1a6f95c10d2b9e1a4d40bc1115e1e13a585",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-31T02:41:48Z",
       "updated_at": "2026-12-31T02:41:50Z",
       "browser_download_url": "https://github.com/excelano/xled/releases/download/v0.13.3/xled_0.13.3-1_arm64.deb"
